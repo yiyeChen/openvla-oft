@@ -1,3 +1,9 @@
+# NOTE
+The `python38` branch is for install openvla-oft with python=3.8, to be compatible with the python version used in Calvin environment.
+
+The update focus on making the OpenVLA model importable for the usage in Calvin, which might sacrifice the RLDS dataset.
+
+---------------------------- Below is original README--------------------------------
 # Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success
 
 **Project website: https://openvla-oft.github.io/**
